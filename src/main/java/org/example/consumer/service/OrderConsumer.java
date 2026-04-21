@@ -1,6 +1,6 @@
 package org.example.consumer.service;
 
-import org.example.consumer.model.Order;
+import org.example.producer.model.Order;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

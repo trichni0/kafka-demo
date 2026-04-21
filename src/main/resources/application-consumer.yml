@@ -19,4 +19,3 @@ logging:
   level:
     org.example.consumer: INFO
     org.springframework.kafka: INFO
-    org.springframework.kafka: INFO
